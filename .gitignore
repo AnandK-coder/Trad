@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+chrome_profile/
+trade_logs/
+*.db
+*.db-journal
+*.log
+.env
